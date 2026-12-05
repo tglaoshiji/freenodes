@@ -94,11 +94,13 @@ keywords: clash,clash节点,mihomo,ss,ssr,trojan,v2ray,v2ray节点,vmess,免费�
 
 **v2ray订阅链接:**
 
-https://stairnode.cczzuu.top/2026/09/stair-20261205.txt
+https://raw.githubusercontent.com/lanzm/MetaFetch/refs/heads/master/list.b64
 
 **clash订阅链接**
 
-https://stairnode.cczzuu.top/2026/09/stair-20261205.yaml
+https://raw.githubusercontent.com/lanzm/MetaFetch/refs/heads/master/list.meta.yml
+
+
 
 
 
