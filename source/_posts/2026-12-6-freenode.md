@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 12月6日 | 最高速度12.9.2M/S，最新SSR/V2ray/Clash/Shadowrocket/Mihomo免费节点高速订阅链接
+title:  12月6日 | 最高速度6.2M/S，最新SSR/V2ray/Clash/Shadowrocket/Mihomo免费节点高速订阅链接
 tags:  [clash,clash节点,mihomo,ss,ssr,trojan,v2ray,v2ray节点,vmess,免费节点,订阅地址,订阅链]
 categories: [免费节点, 科学上网]
 description: 2026年12月6日节点说明 节点数量：50个 最高速度：6.6M/S 节点区域：美国、欧洲、香港、台湾、日本、韩国、新加坡等 clash订阅链接 v2ray订阅链接
@@ -12,7 +12,7 @@ keywords: clash,clash节点,mihomo,ss,ssr,trojan,v2ray,v2ray节点,vmess,免费�
 
 节点数量：50个
 
-最高速度：6.8M/S
+最高速度：6.2M/S
 
 节点区域：美国、欧洲、香港、台湾、日本、韩国、新加坡等
 
